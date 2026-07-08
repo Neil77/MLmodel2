@@ -158,7 +158,8 @@ Gym-Member-Segmentation/
 
 ## Author
 
-Neil 
+Neil  
+
 Vaibhav
 
 Machine Learning Project – Unsupervised Learning using Clustering, PCA, and Anomaly Detection.
